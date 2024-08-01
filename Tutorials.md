@@ -13,4 +13,12 @@ Welcome to Kaas, this guide will walk you through the installation process and s
    - Linux: Use the appropriate package manager for your distribution (e.g., .deb for Debian/Ubuntu, .rpm for Fedora)
 3. Launch Kaas from your applications menu or desktop shortcut.
 
-## Concepts
+### Set up a Model
+
+1. Hover over the side navigation bar on the left and click **Models". This will bring you to the Models page.
+2. At the Model page, pick the provider you want to use and click the **+** button under its logo. This will bring up a dialog modal for you to fill in the API details.
+3. Each provider requires a difference set of fields to be filled, so that you can successfully access its APIs. For example, to use OpenAI, you need to fill it your API Key (_kept in a database on your device_) and name of the model you want to use; you can load names of available models from its API.
+4. Once you filled all the required fields, click **Save**.
+5. You should now see the model you just created under the Your Models section.
+
+### Start a Conversation
