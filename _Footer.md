@@ -1,1 +1,1 @@
-🧀 Kaas
+<div align="center">🧀 Kaas</div>
