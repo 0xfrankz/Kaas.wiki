@@ -11,15 +11,9 @@ Welcome to Kaas, this guide will walk you through the installation process and s
    - Linux: Use the appropriate package manager for your distribution (e.g., .deb for Debian/Ubuntu, .rpm for Fedora)
 3. Launch Kaas from your applications menu or desktop shortcut.
 
-## Set up a Model
+## Create a Model
 
 1. Hover over the side navigation bar on the left and click **Models**. This will bring you to the Models page.
-
-<div align="center">
-
-![edited models_empty](https://github.com/user-attachments/assets/4ec4e78f-1296-40e4-b4c7-7b830dc75613)
-
-</div>
 
 2. Click **Create new model** button, it will open a dialog that asks you to pick a provider you want to create model with
 
@@ -31,3 +25,13 @@ _Note: if you have enabled Proxy on the Settings page, the request to load model
 5. You should now see the model you just created under the Your Models section.
 
 ## Start a Conversation
+
+1. Make sure you have created at least one model
+
+2. Hover over the side navigation bar on the left and click **Conversations**. This will bring you to the Conversations page.
+
+3. Click "Start new conversation" button
+
+4. It will ask you to pick a model for the new conversation, pick one and click **Use this model**
+
+5. A conversation with default title "New conversation" is created, you can now type your question in the input box, upload an image (if the model supports vision) or use a prompt template for more complex prompt ([how to define a prompt template](./)). 
