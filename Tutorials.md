@@ -1,10 +1,8 @@
-# Tutorials
-
-## Quick start
+# Quick start
 
 Welcome to Kaas, this guide will walk you through the installation process and show you how to start chatting with a remote LLM in no time.
 
-### Installation
+## Installation
 
 1. Download the latest release for your operating system from the [Releases page](https://github.com/0xfrankz/Kaas/releases). Kaas currently supports Windows(64-bit), macOS and Linux.
 2. Install the application:
@@ -13,7 +11,7 @@ Welcome to Kaas, this guide will walk you through the installation process and s
    - Linux: Use the appropriate package manager for your distribution (e.g., .deb for Debian/Ubuntu, .rpm for Fedora)
 3. Launch Kaas from your applications menu or desktop shortcut.
 
-### Set up a Model
+## Set up a Model
 
 1. Hover over the side navigation bar on the left and click **Models**. This will bring you to the Models page.
 
@@ -32,4 +30,4 @@ _Note: if you have enabled Proxy on the Settings page, the request to load model
 
 5. You should now see the model you just created under the Your Models section.
 
-### Start a Conversation
+## Start a Conversation
