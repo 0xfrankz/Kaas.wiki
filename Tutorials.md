@@ -24,6 +24,8 @@ _Note: if you have enabled Proxy on the Settings page, the request to load model
 
 5. You should now see the model you just created under the Your Models section.
 
+6. You can create multiple models from the same provider and use the in different conversations.
+
 ## Start a Conversation
 
 1. Make sure you have created at least one model
